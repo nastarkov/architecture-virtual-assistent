@@ -1,0 +1,39 @@
+# Source URLs
+
+- Caelan Vale: https://en.wikipedia.org/wiki/Jon_Snow_(character)
+- Seraya Solfyr: https://en.wikipedia.org/wiki/Daenerys_Targaryen
+- Lyra Valeward: https://en.wikipedia.org/wiki/Arya_Stark
+- Cassian Merrowyn: https://en.wikipedia.org/wiki/Tyrion_Lannister
+- Edric Valeward: https://en.wikipedia.org/wiki/Ned_Stark
+- Maris Merrowyn: https://en.wikipedia.org/wiki/Cersei_Lannister
+- Selene Valeward: https://en.wikipedia.org/wiki/Sansa_Stark
+- Bren Valeward: https://en.wikipedia.org/wiki/Bran_Stark
+- Lucan Merrowyn: https://en.wikipedia.org/wiki/Jaime_Lannister
+- Theron Stormreaver: https://en.wikipedia.org/wiki/Theon_Greyjoy
+- Corin Ashfield: https://en.wikipedia.org/wiki/Samwell_Tarly
+- Orik Frostbear: https://en.wikipedia.org/wiki/Jorah_Mormont
+- Perrin Valefox: https://en.wikipedia.org/wiki/Petyr_Baelish
+- Darian Stonefang: https://en.wikipedia.org/wiki/Sandor_Clegane
+- Elira Dawnmere: https://en.wikipedia.org/wiki/Brienne_of_Tarth
+- Marek Seaworn: https://en.wikipedia.org/wiki/Davos_Seaworth
+- Velisara: https://en.wikipedia.org/wiki/Melisandre
+- Hollow One: https://en.wikipedia.org/wiki/White_Walker
+- Storm Seat: https://en.wikipedia.org/wiki/Iron_Throne_(A_Song_of_Ice_and_Fire)
+- House Valeward: https://en.wikipedia.org/wiki/List_of_A_Song_of_Ice_and_Fire_characters#House_Stark
+- House Solfyr: https://en.wikipedia.org/wiki/List_of_A_Song_of_Ice_and_Fire_characters#House_Targaryen
+- House Merrowyn: https://en.wikipedia.org/wiki/List_of_A_Song_of_Ice_and_Fire_characters#House_Lannister
+- House Hartwynd: https://en.wikipedia.org/wiki/List_of_A_Song_of_Ice_and_Fire_characters#House_Baratheon
+- Ashen Watch: https://en.wikipedia.org/wiki/List_of_A_Song_of_Ice_and_Fire_characters#Night's_Watch
+- Crownguard: https://en.wikipedia.org/wiki/List_of_A_Song_of_Ice_and_Fire_characters#Kingsguard
+- Frosthold: https://en.wikipedia.org/wiki/World_of_A_Song_of_Ice_and_Fire#Winterfell
+- the Skywall: https://en.wikipedia.org/wiki/World_of_A_Song_of_Ice_and_Fire#The_Wall
+- Goldcrag: https://en.wikipedia.org/wiki/World_of_A_Song_of_Ice_and_Fire#Casterly_Rock
+- Elderhaven: https://en.wikipedia.org/wiki/World_of_A_Song_of_Ice_and_Fire#Oldtown
+- Sunspire: https://en.wikipedia.org/wiki/World_of_A_Song_of_Ice_and_Fire#Dragonstone
+- Crownharbor: https://en.wikipedia.org/wiki/World_of_A_Song_of_Ice_and_Fire#King's_Landing
+- Sunreach: https://en.wikipedia.org/wiki/World_of_A_Song_of_Ice_and_Fire#Dorne
+- Seaforge: https://en.wikipedia.org/wiki/World_of_A_Song_of_Ice_and_Fire#Braavos
+- Shackle Bay: https://en.wikipedia.org/wiki/World_of_A_Song_of_Ice_and_Fire#Slaver's_Bay
+- Qazhar: https://en.wikipedia.org/wiki/World_of_A_Song_of_Ice_and_Fire#Qarth
+- Grovekin: https://en.wikipedia.org/wiki/Themes_in_A_Song_of_Ice_and_Fire#Children_of_the_Forest
+- Crimson Betrothal: https://en.wikipedia.org/wiki/A_Storm_of_Swords#Plot
