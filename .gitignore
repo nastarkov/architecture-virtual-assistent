@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.cache_wiki/
+chroma_db/
+.DS_Store
+*.pyc
